@@ -15,5 +15,5 @@ df2 = spark.createDataFrame(data2, ["Name", "Gender"])
 # Perform join
 joined_df = df1.join(df2, on="Name", how="inner")
 
-# Show the result
+# Show the result0000
 joined_df.show()
